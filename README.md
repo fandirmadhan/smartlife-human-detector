@@ -4,6 +4,8 @@
 
 Userscript ringan berbasis TensorFlow.js (`lite_mobilenet_v2`) untuk mendeteksi objek manusia (`person`) pada pemutar `<video>` WebRTC di **SmartLife**, lengkap dengan *bounding box*, skor keyakinan, tombol kontrol *floating*, dan peringatan suara.
 
+> **Kode Sumber & Unduhan:** Anda dapat melihat dan mengambil kode script ini secara langsung di [Greasy Fork](https://greasyfork.org/en/scripts/610607-smartlife-webrtc-video-human-detector-lite-toggle-alert).
+
 ## Fitur Utama
 
 - **Performa Ringan:** Melakukan *downscale* frame sebelum inferensi dan memakai jeda siklus adaptif agar tombol serta navigasi web tetap responsif.
@@ -26,7 +28,7 @@ Ubah nilai konstanta di bagian atas kode sesuai kebutuhan:
 ## Cara Instalasi
 
 1. Pasang ekstensi *userscript manager* di browser (misalnya **Tampermonkey** atau **Violentmonkey**).
-2. Klik **Install** pada [halaman script di Greasy Fork](https://greasyfork.org/en/scripts/610607-smartlife-webrtc-video-human-detector-lite-toggle-alert), lalu konfirmasi penyimpanan di ekstensi.
+2. Buka [halaman script di Greasy Fork](https://greasyfork.org/en/scripts/610607-smartlife-webrtc-video-human-detector-lite-toggle-alert), lalu klik **Install** dan konfirmasi penyimpanan di ekstensi.
 3. Buka `https://protect-us.ismartlife.me/playback` dan jalankan *playback* video CCTV.
 4. Pastikan tombol **`AI: ON`** muncul di layar saat deteksi berjalan.
 
@@ -34,6 +36,7 @@ Ubah nilai konstanta di bagian atas kode sesuai kebutuhan:
 
 - **Suara tidak langsung berbunyi:** Browser umumnya mengizinkan pemutaran audio setelah ada interaksi klik pertama di halaman (misalnya menekan tombol *play* atau kontrol pemutar).
 - **Jika UI terasa berat:** Naikkan `INTERVAL_MS` (misalnya ke `800`–`1000`) atau turunkan `DETECT_WIDTH` (misalnya ke `320`).
+- **Mengambil kode secara manual:** Kunjungi tautan [Greasy Fork](https://greasyfork.org/en/scripts/610607-smartlife-webrtc-video-human-detector-lite-toggle-alert), lalu buka tab **Code** untuk menyalin kodenya.
 
 ---
 *vibe coded using Gemini 4 Hydrogen*
